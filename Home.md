@@ -1,3 +1,5 @@
+<!-- ![](new.gif)-->
+<!-- ![](updated.gif)-->
 # EMS31 - Embedded Systems 3
 
 Dit repository is bedoeld voor studenten en docenten van de opleiding Elektrotechniek van de Hogeschool Rotterdam en wordt gebruikt het studiemateriaal voor de cursus "EMS31 - Embedded Systems 3" te verspreiden.
@@ -41,7 +43,7 @@ Een overzicht van alle leerdoelen van kwartaal 3 per week kun je hier vinden: [O
 
 [Eindopdracht_1.pdf](Opdrachten/Eindopdracht_1.pdf) met bijbehorend [Nakijkmodel.pdf](Opdrachten/Nakijkmodel_eindopdracht_1.pdf)
 
-[Eindopdracht_1_Herk.pdf](Opdrachten/Eindopdracht_1_Herk.pdf) met bijbehorend [Nakijkmodel.pdf](Opdrachten/Nakijkmodel_eindopdracht_1_Herk.pdf) ![](new.gif)
+[Eindopdracht_1_Herk.pdf](Opdrachten/Eindopdracht_1_Herk.pdf) met bijbehorend [Nakijkmodel.pdf](Opdrachten/Nakijkmodel_eindopdracht_1_Herk.pdf)
 
 ### Informatie kwartaal 3
 
@@ -65,7 +67,7 @@ Een overzicht van alle leerdoelen van kwartaal 3 per week kun je hier vinden: [O
 - De Embedded-C-Coding-Standard van de [Barr Group](https://barrgroup.com) kun je [hier](Documenten/Barr_Group_2018_Embedded_C_Coding_Standard.pdf) vinden.
 - De [SEI](https://www.securecoding.cert.org) CERT C Coding Standard kun je [hier](Documenten/SEI CERT C Coding Standard 2016-v01.pdf) vinden.
 - Tool om documentatie te genereren vanuit de sourcecode: [http://www.doxygen.org](http://www.doxygen.org/).
-- Interessante marktstudie op het gebied van Embedded Systems: [EETimes_Embedded_2019_Embedded_Markets_Study.pdf](Documenten/EETimes_Embedded_2019_Embedded_Markets_Study.pdf).
+- Interessante marktstudie op het gebied van Embedded Systems: [Aspencore_2023_Embedded_Markets_Study.pdf](Documenten/Aspencore_2023_Embedded_Markets_Study.pdf).
 
 ### Tips en Tricks kwartaal 3
 

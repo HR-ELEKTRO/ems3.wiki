@@ -1,6 +1,6 @@
 [TOC]
 
-# Software benodigd voor EMS30 kwartaal 4
+# Software benodigd voor EMS31
 
 De opdrachten moeten thuis op een pc uitgevoerd worden. We maken daarbij gebruik van een groot aantal programma's. De eenvoudigste manier om dit te doen is door gebruik te maken van Windows Subsystem for Linux (WSL). De stappen gaan ervan uit dat jouw Windows systeem [up-to-date is met de laatste windows-update versies](https://support.microsoft.com/en-us/windows/get-the-latest-windows-update-7d20e88c-0568-483a-37bc-c3885390d212) en [virtualisatie aan heeft staan](https://thegeekpage.com/how-to-check-if-virtualization-is-enabled-in-windows-10/).
 
@@ -17,8 +17,8 @@ De opdrachten moeten thuis op een pc uitgevoerd worden. We maken daarbij gebruik
 Als er om administratie rechten wordt gevraagd kun je deze accepteren.
 `Start de computer nu opnieuw op.`
 
-## EMS30 distributie installeren
-De docent heeft een image gemaakt op basis van Arch Linux waar de benodigde software op is geïnstalleerd. Download [ems30_wsl.zip](https://hrnl-my.sharepoint.com/:u:/g/personal/versd_hr_nl/Ee_8yqqp_K1BoWPxIegqa8IBqCIjX8CIR9-YncJ9RVQZ3A?e=kzrbue) en pak deze uit naar bijvoorbeeld `c:\ems30_wsl\` of `%HOMEPATH%`. De hele WSL machine zal zich in deze map bevinden. Voer het `ems30_registreren` script uit door erop te dubbelklikken, dit installeert de ESM30 distributie. Dit kan even duren dus heb geduld.
+## EMS31 distributie installeren
+De docent heeft een image gemaakt op basis van Arch Linux waar de benodigde software op is geïnstalleerd. Download [ems31_wsl.zip](#) en pak deze uit naar bijvoorbeeld `c:\ems31_wsl\` of `%HOMEPATH%`. De hele WSL machine zal zich in deze map bevinden. Voer het `ems31_registreren` script uit door erop te dubbelklikken, dit installeert de ESM31 distributie. Dit kan even duren dus heb geduld.
 
 ![](figs/ems30_wsl/ems30_registreren.png)
 
@@ -54,7 +54,7 @@ Er wordt verbinding gemaakt en een VSCode-server wordt onder de WSL instantie ge
 ![](figs/ems30_wsl/vscode_opening_wsl.png)
 
 ## Voorbeeldproject openen
-Het bovenste icoontje van de linker balk heet de "explorer". Dit is in feite de bestandsverkenner. Klik op "Open Folder" en ga naar "Opdrachten/Hallo_EMS30". Klik op "OK"
+Het bovenste icoontje van de linker balk heet de "explorer". Dit is in feite de bestandsverkenner. Klik op "Open Folder" en ga naar "Opdrachten/Hallo_EMS31". Klik op "OK"
 
 ![](figs/ems30_wsl/vscode_open_folder.png)
 
@@ -91,7 +91,7 @@ De installatie wijst grotendeels zichzelf. Kies bij het installeren van CCS voor
 
 
 # Software installeren binnen WSL
-De EMS30 distributie maakt gebruik van Arch Linux. De package manager van Arch Linux heet 'pacman'. Arch Linux maakt gebruik van een rolling release systeem. Dit betekent dat, in tegenstelling tot ubuntu, je vrijwel altijd up-to-date bent. Om alle packages (software) van het systeem bij te werken:
+De EMS31 distributie maakt gebruik van Arch Linux. De package manager van Arch Linux heet 'pacman'. Arch Linux maakt gebruik van een rolling release systeem. Dit betekent dat, in tegenstelling tot ubuntu, je vrijwel altijd up-to-date bent. Om alle packages (software) van het systeem bij te werken:
 
     $sudo pacman -Syu 
 

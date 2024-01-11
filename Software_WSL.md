@@ -22,7 +22,7 @@ De docent heeft een image gemaakt op basis van Arch Linux waar de benodigde soft
 
 ![](figs/ems30_wsl/ems30_registreren.png)
 
-Je kunt controleren of het is gelukt door via het start menu "WSL" uit te voeren. Het wachtwoord van de gebruiker is "ems". 
+Je kunt controleren of het is gelukt door op EMS31.exe dubbel te klikken. Het wachtwoord van de gebruiker is "ems". 
 
 ![](figs/ems30_wsl/wsl_uitvoeren.png)
 
@@ -94,7 +94,8 @@ De installatie wijst grotendeels zichzelf. Kies bij het installeren van CCS voor
 
 
 # Software installeren binnen WSL
-De EMS31 distributie maakt gebruik van Arch Linux. De package manager van Arch Linux heet 'pacman'. Arch Linux maakt gebruik van een rolling release systeem. Dit betekent dat, in tegenstelling tot ubuntu, je vrijwel altijd up-to-date bent. Om alle packages (software) van het systeem bij te werken:
+De EMS31 distributie maakt gebruik van Arch Linux. De package manager van Arch Linux heet 'pacman'. Arch Linux maakt gebruik van een rolling release systeem. Dit betekent dat, in tegenstelling tot ubuntu, je vrijwel altijd up-to-date bent. Onderstaande commando's maken gebruik van sudo. Als er om een wachtwoord wordt gevraagd is dit "ems". De commando's moet je invullen zonder het dollarteken($). 
+Om alle packages (software) van het systeem bij te werken:
 
     $sudo pacman -Syu 
 

@@ -17,8 +17,8 @@ De opdrachten moeten thuis op een pc uitgevoerd worden. We maken daarbij gebruik
 Als er om administratie rechten wordt gevraagd kun je deze accepteren.
 `Start de computer nu opnieuw op.`
 
-## EMS31 distributie installeren
-De docent heeft een image gemaakt op basis van Arch Linux waar de benodigde software op is geïnstalleerd. Download [ems31_wsl.zip](#) en pak deze uit naar bijvoorbeeld `c:\ems31_wsl\` of `%HOMEPATH%`. De hele WSL machine zal zich in deze map bevinden. Voer het `ems31_registreren` script uit door erop te dubbelklikken, dit installeert de ESM31 distributie. Dit kan even duren dus heb geduld.
+## EMS31 distributie installeren ([video](https://mediasite.hro.nl/Mediasite/play/71006dd2436e469fa3482128342db4d31d))
+De docent heeft een image gemaakt op basis van Arch Linux waar de benodigde software op is geïnstalleerd. Download [ems31_wsl.zip](https://hrnl-my.sharepoint.com/:u:/g/personal/versd_hr_nl/Ebu4mfWocu9HkxL4Uho8nE0BIv13daH0BqsH1xYBwhd7oQ) en pak deze uit naar bijvoorbeeld `c:\ems31_wsl\` of `%HOMEPATH%`. De hele WSL machine zal zich in deze map bevinden. Voer het `ems31_registreren` script uit door erop te dubbelklikken, dit installeert de ESM31 distributie. Dit kan even duren dus heb geduld.
 
 ![](figs/ems30_wsl/ems30_registreren.png)
 
@@ -45,7 +45,7 @@ VSCode werkt op basis van extensies. Installeer de remote extensie door eerst in
 ![](figs/ems30_wsl/vscode_install_remote_ext.png)
 
 ## WSL venster openen
-Met de extensie kunnen we nu verbinding maken met de WSL instantie. Druk in VSCode op `F1` om het commando venster te openen. Type WSL en kies voor `WSL: New WSL Window`.
+Met de extensie kunnen we nu verbinding maken met de WSL instantie. Druk in VSCode op links op het "Remote Explorer" icoontje (computerscherm met bolletje). Zorg ervoor dat links boven "WSL Targets" is geselecteerd.  Hou je muis over de EMS31 en druk op het pijltje. Dit zorgt ervoor dat VSCode verbinding gaat maken met de EMS31 instantie.
 
 ![](figs/ems30_wsl/vscode_open_wsl.png)
 
@@ -62,14 +62,14 @@ Bij het openen van nieuwe mappen zal VSCode altijd nagaan of je dit vertrouwt. J
 
 ![](figs/ems30_wsl/vscode_trust.png)
 
-CMake zal vragen welke toolkit je wilt gebruiken. Je kunt hier op de optie klikken met `Using compilers C = /usr/sbin/gcc`. Mocht het venstertje verdwijnen dan kun je op de onderste balk van VS Code op "No active kit" drukken.
+CMake kan vragen welke toolkit je wilt gebruiken. Je kunt hier op de optie klikken met `Using compilers C = /usr/sbin/gcc`. Mocht het venstertje verdwijnen dan kun je op de onderste balk van VS Code op "No active kit" drukken.
 
 ![](figs/ems30_wsl/cmake_config.png)
 
 ## Project debuggen
 Het project maakt gebruik van CMake in plaats van Makefiles. Het CMakeList bestand in de map beschrijft het project en wat er gecompileerd moet worden. Dit is nu ingesteld dat main.c en alle bestanden in de "src" folder worden meegecompileerd. De EMS30 WSL instantie heeft al een aantal extensies geïnstalleerd staan, waaronder CMake.
 
-Je kunt een breakpoint in main.c zetten en debuggen om te kijken of alles werkt door in de onderste balk op het kevertje te klikken.
+Je kunt een breakpoint in main.c zetten en debuggen om te kijken of alles werkt door in de onderste oranje balk op het kevertje te klikken.
 
 ![](figs/ems30_wsl/vscode_debugging.png)
 

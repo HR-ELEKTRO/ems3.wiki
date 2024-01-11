@@ -1,6 +1,6 @@
 [TOC]
 
-# Software benodigd voor EMS30 kwartaal 4
+# Software benodigd voor EMS31
 
 De opdrachten moeten thuis op een pc uitgevoerd worden. We maken daarbij gebruik van een groot aantal programma's. De eenvoudigste manier om dit te doen is door gebruik te maken van Windows Subsystem for Linux (WSL). De stappen gaan ervan uit dat jouw Windows systeem [up-to-date is met de laatste windows-update versies](https://support.microsoft.com/en-us/windows/get-the-latest-windows-update-7d20e88c-0568-483a-37bc-c3885390d212) en [virtualisatie aan heeft staan](https://thegeekpage.com/how-to-check-if-virtualization-is-enabled-in-windows-10/).
 
@@ -17,12 +17,12 @@ De opdrachten moeten thuis op een pc uitgevoerd worden. We maken daarbij gebruik
 Als er om administratie rechten wordt gevraagd kun je deze accepteren.
 `Start de computer nu opnieuw op.`
 
-## EMS30 distributie installeren
-De docent heeft een image gemaakt op basis van Arch Linux waar de benodigde software op is geïnstalleerd. Download [ems30_wsl.zip](https://hrnl-my.sharepoint.com/:u:/g/personal/versd_hr_nl/Ee_8yqqp_K1BoWPxIegqa8IBqCIjX8CIR9-YncJ9RVQZ3A?e=kzrbue) en pak deze uit naar bijvoorbeeld `c:\ems30_wsl\` of `%HOMEPATH%`. De hele WSL machine zal zich in deze map bevinden. Voer het `ems30_registreren` script uit door erop te dubbelklikken, dit installeert de ESM30 distributie. Dit kan even duren dus heb geduld.
+## EMS31 distributie installeren ([video](https://mediasite.hro.nl/Mediasite/play/71006dd2436e469fa3482128342db4d31d))
+De docent heeft een image gemaakt op basis van Arch Linux waar de benodigde software op is geïnstalleerd. Download [ems31_wsl.zip](https://hrnl-my.sharepoint.com/:u:/g/personal/versd_hr_nl/Ebu4mfWocu9HkxL4Uho8nE0BIv13daH0BqsH1xYBwhd7oQ) en pak deze uit naar bijvoorbeeld `c:\ems31_wsl\` of `%HOMEPATH%`. De hele WSL machine zal zich in deze map bevinden. Voer het `ems31_registreren` script uit door erop te dubbelklikken, dit installeert de ESM31 distributie. Dit kan even duren dus heb geduld.
 
 ![](figs/ems30_wsl/ems30_registreren.png)
 
-Je kunt controleren of het is gelukt door via het start menu "WSL" uit te voeren. Het wachtwoord van de gebruiker is "ems". 
+Je kunt controleren of het is gelukt door op EMS31.exe dubbel te klikken. Het wachtwoord van de gebruiker is "ems". 
 
 ![](figs/ems30_wsl/wsl_uitvoeren.png)
 
@@ -45,7 +45,7 @@ VSCode werkt op basis van extensies. Installeer de remote extensie door eerst in
 ![](figs/ems30_wsl/vscode_install_remote_ext.png)
 
 ## WSL venster openen
-Met de extensie kunnen we nu verbinding maken met de WSL instantie. Druk in VSCode op `F1` om het commando venster te openen. Type WSL en kies voor `WSL: New WSL Window`.
+Met de extensie kunnen we nu verbinding maken met de WSL instantie. Druk in VSCode op links op het "Remote Explorer" icoontje (computerscherm met bolletje). Zorg ervoor dat links boven "WSL Targets" is geselecteerd.  Hou je muis over de EMS31 en druk op het pijltje. Dit zorgt ervoor dat VSCode verbinding gaat maken met de EMS31 instantie.
 
 ![](figs/ems30_wsl/vscode_open_wsl.png)
 
@@ -54,7 +54,7 @@ Er wordt verbinding gemaakt en een VSCode-server wordt onder de WSL instantie ge
 ![](figs/ems30_wsl/vscode_opening_wsl.png)
 
 ## Voorbeeldproject openen
-Het bovenste icoontje van de linker balk heet de "explorer". Dit is in feite de bestandsverkenner. Klik op "Open Folder" en ga naar "Opdrachten/Hallo_EMS30". Klik op "OK"
+Het bovenste icoontje van de linker balk heet de "explorer". Dit is in feite de bestandsverkenner. Klik op "Open Folder" en ga naar "Opdrachten/Hallo_EMS31". Klik op "OK"
 
 ![](figs/ems30_wsl/vscode_open_folder.png)
 
@@ -62,18 +62,21 @@ Bij het openen van nieuwe mappen zal VSCode altijd nagaan of je dit vertrouwt. J
 
 ![](figs/ems30_wsl/vscode_trust.png)
 
-CMake zal vragen welke toolkit je wilt gebruiken. Je kunt hier op de optie klikken met `Using compilers C = /usr/sbin/gcc`. Mocht het venstertje verdwijnen dan kun je op de onderste balk van VS Code op "No active kit" drukken.
+CMake zou kunnen vragen welke toolkit je wilt gebruiken. Je kunt hier op de optie klikken met `Using compilers C = /usr/sbin/gcc`. Mocht het venstertje verdwijnen dan kun je op de onderste balk van VS Code op "No active kit" drukken.
 
 ![](figs/ems30_wsl/cmake_config.png)
 
 ## Project debuggen
 Het project maakt gebruik van CMake in plaats van Makefiles. Het CMakeList bestand in de map beschrijft het project en wat er gecompileerd moet worden. Dit is nu ingesteld dat main.c en alle bestanden in de "src" folder worden meegecompileerd. De EMS30 WSL instantie heeft al een aantal extensies geïnstalleerd staan, waaronder CMake.
 
-Je kunt een breakpoint in main.c zetten en debuggen om te kijken of alles werkt door in de onderste balk op het kevertje te klikken.
+Je kunt een breakpoint in main.c zetten en debuggen om te kijken of alles werkt door in de onderste oranje balk op het kevertje te klikken.
 
 ![](figs/ems30_wsl/vscode_debugging.png)
 
-## WSL instantie verwijderen
+# GIT Instellen
+Gezien bij EMS31 er veel met GIT wordt gewerkt is het handig ook alvast GIT te configureren binnen de EMS31 WSL-instantie. Je kunt hiervoor de stappen volgen van [deze handleiding](Software_WSL_git.md)
+
+# WSL instantie verwijderen
 Na afloop van dit vak wil je misschien de instantie van je computer halen. Dit kun je doen met behulp van het `EMS30.exe clean` commando in de map waar je de WSL instantie had geplaatst.
 
 # CCS en SimpleLink SDK installeren
@@ -91,7 +94,8 @@ De installatie wijst grotendeels zichzelf. Kies bij het installeren van CCS voor
 
 
 # Software installeren binnen WSL
-De EMS30 distributie maakt gebruik van Arch Linux. De package manager van Arch Linux heet 'pacman'. Arch Linux maakt gebruik van een rolling release systeem. Dit betekent dat, in tegenstelling tot ubuntu, je vrijwel altijd up-to-date bent. Om alle packages (software) van het systeem bij te werken:
+De EMS31 distributie maakt gebruik van Arch Linux. De package manager van Arch Linux heet 'pacman'. Arch Linux maakt gebruik van een rolling release systeem. Dit betekent dat, in tegenstelling tot ubuntu, je vrijwel altijd up-to-date bent. Onderstaande commando's maken gebruik van sudo. Als er om een wachtwoord wordt gevraagd is dit "ems". De commando's moet je invullen zonder het dollarteken($). 
+Om alle packages (software) van het systeem bij te werken:
 
     $sudo pacman -Syu 
 

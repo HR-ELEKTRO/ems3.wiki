@@ -62,7 +62,7 @@ Bij het openen van nieuwe mappen zal VSCode altijd nagaan of je dit vertrouwt. J
 
 ![](figs/ems30_wsl/vscode_trust.png)
 
-CMake kan vragen welke toolkit je wilt gebruiken. Je kunt hier op de optie klikken met `Using compilers C = /usr/sbin/gcc`. Mocht het venstertje verdwijnen dan kun je op de onderste balk van VS Code op "No active kit" drukken.
+CMake zou kunnen vragen welke toolkit je wilt gebruiken. Je kunt hier op de optie klikken met `Using compilers C = /usr/sbin/gcc`. Mocht het venstertje verdwijnen dan kun je op de onderste balk van VS Code op "No active kit" drukken.
 
 ![](figs/ems30_wsl/cmake_config.png)
 
@@ -72,6 +72,9 @@ Het project maakt gebruik van CMake in plaats van Makefiles. Het CMakeList besta
 Je kunt een breakpoint in main.c zetten en debuggen om te kijken of alles werkt door in de onderste oranje balk op het kevertje te klikken.
 
 ![](figs/ems30_wsl/vscode_debugging.png)
+
+## GIT Instellen
+Gezien bij EMS31 er veel met GIT wordt gewerkt is het handig ook alvast GIT te configureren binnen de EMS31 WSL instantie. Je kunt hiervoor de stappen volgen van [deze handleiding](Software_WSL_git.md)
 
 ## WSL instantie verwijderen
 Na afloop van dit vak wil je misschien de instantie van je computer halen. Dit kun je doen met behulp van het `EMS30.exe clean` commando in de map waar je de WSL instantie had geplaatst.

@@ -73,8 +73,8 @@ Je kunt een breakpoint in main.c zetten en debuggen om te kijken of alles werkt 
 
 ![](figs/ems30_wsl/vscode_debugging.png)
 
-# GIT Instellen
-Gezien bij EMS31 er veel met GIT wordt gewerkt is het handig ook alvast GIT te configureren binnen de EMS31 WSL-instantie. Je kunt hiervoor de stappen volgen van [deze handleiding](Software_WSL_git.md)
+# Git Instellen
+Gezien bij EMS31 er veel met Git wordt gewerkt is het handig ook alvast Git te configureren binnen de EMS31 WSL-instantie. Je kunt hiervoor de stappen volgen van [deze handleiding](Software_WSL_git.md)
 
 # WSL instantie verwijderen
 Na afloop van dit vak wil je misschien de instantie van je computer halen. Dit kun je doen met behulp van het `EMS30.exe clean` commando in de map waar je de WSL instantie had geplaatst.

@@ -43,7 +43,7 @@ Een overzicht van alle leerdoelen van kwartaal 3 per week kun je hier vinden: [O
 
 ### Eindopdracht kwartaal 3
 
-<!--[-->Eindopdracht_1.pdf<!--](Opdrachten/Eindopdracht_1.pdf)--> met bijbehorend <!--[Nakijkmodel.pdf](Opdrachten/Nakijkmodel_eindopdracht_1.pdf)--> Nakijkmodek.pdf
+[Eindopdracht_1.pdf](Opdrachten/Eindopdracht_1.pdf) met bijbehorend [Nakijkmodel.pdf](Opdrachten/EMS31_nakijkmodel_DT1_v1.pdf) Nakijkmodel.pdf.
 
 <!--[Eindopdracht_1_Herk.pdf](Opdrachten/Eindopdracht_1_Herk.pdf) met bijbehorend [Nakijkmodel.pdf](Opdrachten/Nakijkmodel_eindopdracht_1_Herk.pdf)-->
 

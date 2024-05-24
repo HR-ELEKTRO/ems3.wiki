@@ -43,7 +43,7 @@ Een overzicht van alle leerdoelen van kwartaal 3 per week kun je hier vinden: [O
 
 ### Eindopdracht kwartaal 3
 
-[Eindopdracht_1.pdf](Opdrachten/Eindopdracht_1.pdf) met bijbehorend [Nakijkmodel.pdf](Opdrachten/EMS31_nakijkmodel_DT1_v1.pdf) Nakijkmodel.pdf.
+[Eindopdracht_1.pdf](Opdrachten/Eindopdracht_1.pdf) met bijbehorend [Nakijkmodel.pdf](Opdrachten/EMS31_nakijkmodel_DT1_v1.pdf).
 
 <!--[Eindopdracht_1_Herk.pdf](Opdrachten/Eindopdracht_1_Herk.pdf) met bijbehorend [Nakijkmodel.pdf](Opdrachten/Nakijkmodel_eindopdracht_1_Herk.pdf)-->
 
@@ -61,8 +61,7 @@ Een overzicht van alle leerdoelen van kwartaal 3 per week kun je hier vinden: [O
 - Animatie van verschillende datastructuren: [Visual Algorithms](https://visualgo.net/en).
 - Gebruik van Git in Visual Studio Code: [Git in Visual Studio Code](https://code.visualstudio.com/docs/sourcecontrol/overview).
 - Gebruik van Git in Code Composer Studio: [Git in Code Composer Studio](https://software-dl.ti.com/ccs/esd/documents/sdto_ccs_git-with-ccs.html).
-   - Zie ook filmpjes over het gebruik van Git in CCS op de [PEE20 wiki](https://bitbucket.org/HR_ELEKTRO/pee20/wiki/Home)
-<!--- Plugin voor het gebruik van Gitflow in Visual Studio Code: [Gitflow](https://marketplace.visualstudio.com/items?itemName=vector-of-bool.gitflow).-->
+- Zie ook filmpjes over het gebruik van Git in CCS op de [PEE20 wiki](https://bitbucket.org/HR_ELEKTRO/pee20/wiki/Home) <!-- - Plugin voor het gebruik van Gitflow in Visual Studio Code: [Gitflow](https://marketplace.visualstudio.com/items?itemName=vector-of-bool.gitflow).-->
 - Het testframework GoogleTest dat we gebruiken met CTest: [GoogleTest](http://google.github.io/googletest/).
 - Een statische analyse tool voor C/C++ code: [Cppcheck](http://cppcheck.sourceforge.net/). Er is ook een plug-in voor Visual Studio Code beschikbaar: [Cppcheck Plug-in](https://marketplace.visualstudio.com/items?itemName=NathanJ.cppcheck-plugin). Deze is al geïnstalleerd in WSL:EMS31.
 - Informatie over de MISRA C Guidelines kun je vinden op: [MISRA](https://misra.org.uk/product/misra-c2023/).

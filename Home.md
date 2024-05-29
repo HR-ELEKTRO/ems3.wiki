@@ -43,9 +43,7 @@ Een overzicht van alle leerdoelen van kwartaal 3 per week kun je hier vinden: [O
 
 ### Eindopdracht kwartaal 3
 
-[Eindopdracht_1.pdf](Opdrachten/Eindopdracht_1.pdf) met bijbehorend [Nakijkmodel.pdf](Opdrachten/EMS31_nakijkmodel_DT1_v1.pdf).
-
-<!--[Eindopdracht_1_Herk.pdf](Opdrachten/Eindopdracht_1_Herk.pdf) met bijbehorend [Nakijkmodel.pdf](Opdrachten/Nakijkmodel_eindopdracht_1_Herk.pdf)-->
+De eindopdracht en de herkansing voor de eindopdracht van kwartaal 3 (Eindopdracht 1) vind je t.z.t. op Brightspace.
 
 ### Informatie kwartaal 3
 
@@ -106,9 +104,7 @@ Een overzicht van alle leerdoelen van week kwartaal 4 per week kun je hier vinde
 
 ### Eindopdracht kwartaal 4
 
-<!--[-->Eindopdracht_2.pdf<!--](Opdrachten/Eindopdracht_2.pdf)--> met bijbehorend <!--[Nakijkmodel.pdf](Opdrachten/Nakijkmodel_eindopdracht_2.pdf)--> Nakijkmodel.pdf
-
-<!--[Eindopdracht_2_Herk.pdf](Opdrachten/Eindopdracht_2_Herk.pdf) met bijbehorend [Nakijkmodel.pdf](Opdrachten/Nakijkmodel_eindopdracht_2_Herk.pdf)-->
+De eindopdracht en de herkansing voor de eindopdracht van kwartaal 4 (Eindopdracht 2) vind je t.z.t. op Brightspace.
 
 ### Informatie kwartaal 4
 

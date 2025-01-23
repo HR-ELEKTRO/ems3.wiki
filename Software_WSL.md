@@ -1,3 +1,5 @@
+# Inhoudsopgave
+
 [TOC]
 
 # Software benodigd voor EMS31
@@ -22,7 +24,7 @@ De docent heeft een image gemaakt op basis van Arch Linux waar de benodigde soft
 
 ![](figs/ems30_wsl/ems30_registreren.png)
 
-Je kunt controleren of het is gelukt door op EMS31.exe dubbel te klikken. Het wachtwoord van de gebruiker is "ems". 
+Je kunt controleren of het is gelukt door op EMS31.exe dubbel te klikken.
 
 ![](figs/ems30_wsl/wsl_uitvoeren.png)
 
@@ -67,9 +69,9 @@ CMake zou kunnen vragen welke toolkit je wilt gebruiken. Je kunt hier op de opti
 ![](figs/ems30_wsl/cmake_config.png)
 
 ## Project debuggen
-Het project maakt gebruik van CMake in plaats van Makefiles. Het CMakeList bestand in de map beschrijft het project en wat er gecompileerd moet worden. Dit is nu ingesteld dat main.c en alle bestanden in de "src" folder worden meegecompileerd. De EMS30 WSL instantie heeft al een aantal extensies geïnstalleerd staan, waaronder CMake.
+Het project maakt gebruik van CMake in plaats van Makefiles. Het CMakeList bestand in de map beschrijft het project en wat er gecompileerd moet worden. Dit is nu ingesteld dat main.c en alle bestanden in de "src" folder worden meegecompileerd. De EMS31 WSL instantie heeft al een aantal extensies geïnstalleerd staan, waaronder CMake.
 
-Je kunt een breakpoint in main.c zetten en debuggen om te kijken of alles werkt door in de onderste oranje balk op het kevertje te klikken.
+Je kunt een breakpoint in main.c zetten en debuggen om te kijken of alles werkt door in de onderste balk op het kevertje te klikken.
 
 ![](figs/ems30_wsl/vscode_debugging.png)
 
@@ -77,29 +79,27 @@ Je kunt een breakpoint in main.c zetten en debuggen om te kijken of alles werkt 
 Gezien bij EMS31 er veel met Git wordt gewerkt is het handig ook alvast Git te configureren binnen de EMS31 WSL-instantie. Je kunt hiervoor de stappen volgen van [deze handleiding](Software_WSL_git.md)
 
 # WSL instantie verwijderen
-Na afloop van dit vak wil je misschien de instantie van je computer halen. Dit kun je doen met behulp van het `EMS30.exe clean` commando in de map waar je de WSL instantie had geplaatst.
+Na afloop van dit vak wil je misschien de instantie van je computer halen. Dit kun je doen met behulp van het `EMS31.exe clean` commando in de map waar je de WSL instantie had geplaatst.
 
 # CCS en SimpleLink SDK installeren
-Bij EMS10 en EMS20 heb je al gebruik gemaakt van Code Composer Studio (CCS) van Texas Instruments om de [EXP430G2ET LaunchPad](https://www.ti.com/tool/MSP-EXP430G2ET) en de [CC3220S LaunchPad](https://www.ti.com/tool/CC3220S-LAUNCHXL) te programmeren. Deze Launchpads gaan je bij EMS30 ook weer gebruiken. We raden je aan om de laatste versie van CCS en van de SimpleLink CC32XX SDK te installeren.
-
-Deze kun je downloaden van de TI website:
- 
- - [CCS 12.3](https://dr-download.ti.com/software-development/ide-configuration-compiler-or-debugger/MD-J1VdearkvK/12.3.0/CCS12.3.0.00005_win64.zip)
- - [SimpleLink CC32XX SDK 6.10](https://dr-download.ti.com/secure/software-development/software-development-kit-sdk/MD-4ToVOKXiZP/6.10.00.05/simplelink_cc32xx_sdk_6_10_00_05.exe)
-
-De installatie wijst grotendeels zichzelf. Kies bij het installeren van CCS voor een *Custom Installation* en installeer alleen de volgende componenten:
-
-- MSP430 ultra-low power MCUs;
-- Simplelink Wi-Fi CC32XX Wireless MCUs.
-
+Bij EMS10 en EMS20 heb je al gebruik gemaakt van Code Composer Studio (CCS) van Texas Instruments om de [EXP430G2ET LaunchPad](https://www.ti.com/tool/MSP-EXP430G2ET) en de [CC3220S LaunchPad](https://www.ti.com/tool/CC3220S-LAUNCHXL) te programmeren. 
+Deze Launchpads gaan je bij EMS31 ook weer gebruiken. 
+We raden je aan om Code Composer Studio **versie 12.4** en de SimpleLink CC32XX SDK **versie 6.10** te installeren.
+Je kunt hiervoor de stappen volgen van [deze handleiding](https://bitbucket.org/HR_ELEKTRO/ems20/wiki/installatie_software.md).
 
 # Software installeren binnen WSL
-De EMS31 distributie maakt gebruik van Arch Linux. De package manager van Arch Linux heet 'pacman'. Arch Linux maakt gebruik van een rolling release systeem. Dit betekent dat, in tegenstelling tot ubuntu, je vrijwel altijd up-to-date bent. Onderstaande commando's maken gebruik van sudo. Als er om een wachtwoord wordt gevraagd is dit "ems". De commando's moet je invullen zonder het dollarteken($). 
+De EMS31 distributie maakt gebruik van Arch Linux.
+De package manager van Arch Linux heet "`pacman`".
+Arch Linux maakt gebruik van een rolling release systeem.
+Dit betekent dat, in tegenstelling tot Ubuntu, je vrijwel altijd up-to-date bent. 
+Onderstaande commando's maken gebruik van het commando `sudo` (SuperUser DO) om de benodigde rechten te verkrijgen.
+Als er om een wachtwoord wordt gevraagd, vul dan "ems" in.
+De commando's moet je invullen zonder het dollarteken($).
 Om alle packages (software) van het systeem bij te werken:
 
     $sudo pacman -Syu 
 
-Of als je dit al een tijd niet gedaan hebt is het verstandig eerst de keyring te updaten om de laatste keys binnen te halen met
+Of als je dit al een tijd niet gedaan hebt, is het verstandig eerst de keyring te updaten om de laatste keys binnen te halen met
 
     $sudo pacman -Sy archlinux-keyring
 

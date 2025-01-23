@@ -1,3 +1,4 @@
+# Inhoudsopgave
 [TOC]
 
 # Git opzetten in WSL-distributie
@@ -16,6 +17,8 @@ SSH (Secure Shell) staat nog niet geïnstalleerd op de EMS-distributie. We kunne
 
     $ sudo pacman -Sy openssh
 
+Als er om een wachtwoord wordt gevraagd, vul dan "ems" in.
+
 Hierna kunnen we een sleutel laten genereren. De standaard instellingen zijn prima, dus je kunt bij elke vraag op enter drukken:
 
     $ ssh-keygen -t ed25519
@@ -32,7 +35,7 @@ Kopieer de uitvoer. Je kunt jouw sleutel op de onderstaande manier toevoegen aan
 
     $ ssh -T git@bitbucket.org
 
-Accepteer de sleutel van Bitbucket door 'yes' in te typen.
+Accepteer de sleutel van Bitbucket door "yes" in te typen.
 
 ![](figs/test_bb_key.png)
 

@@ -4,9 +4,11 @@
 
 Dit repository is bedoeld voor studenten en docenten van de opleiding Elektrotechniek van de Hogeschool Rotterdam en wordt gebruikt het studiemateriaal voor de cursus "EMS31 - Embedded Systems 3" te verspreiden.
 
-**Let op! Deze wiki is nog niet volledig voor studiejaar 2023-2024.**
+**Let op! Documenten kunnen lopende de cursus nog aangepast worden.**
 
 De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeteringen en suggesties zijn altijd welkom! Maak als je ons feedback wilt geven een [issue](https://bitbucket.org/HR_ELEKTRO/ems31/issues) aan.
+
+## Inhoudsopgave
 
 [TOC]
 
@@ -21,7 +23,7 @@ De opdrachten worden thuis op een pc uitgevoerd. We maken daarbij gebruik WSL (W
 
 ## Benodigde hardware
 
-Naast je eigen pc maak je ook gebruik van de MSP430G2 Launchpad die je ook al bij [EMS10](https://bitbucket.org/HR_ELEKTRO/ems10/wiki/Home) hebt gebruikt en de CC3220S Launchpad die je ook al bij [EMS20](https://bitbucket.org/HR_ELEKTRO/ems20/wiki/Home) hebt gebruikt. Beide zijn, indien nodig, te koop in de winkel op Academie Plein.
+Naast je eigen pc maak je ook gebruik van de MSP430G2 Launchpad die je ook al bij [EMS10](https://bitbucket.org/HR_ELEKTRO/ems10/wiki/Home) hebt gebruikt en de CC3220S Launchpad die je ook al bij [EMS20](https://bitbucket.org/HR_ELEKTRO/ems20/wiki/Home) hebt gebruikt. Beide zijn, indien nodig, te koop in de [Hintshop](https://hintshop.hr.nl/ProductOverzicht.aspx?afdeling=530160).
 
 ## Kwartaal 3
 

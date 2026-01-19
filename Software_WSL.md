@@ -19,16 +19,16 @@ De opdrachten moeten thuis op een pc uitgevoerd worden. We maken daarbij gebruik
 Als er om administratie rechten wordt gevraagd kun je deze accepteren.
 `Start de computer nu opnieuw op.`
 
-## EMS31 distributie installeren ([video](https://mediasite.hro.nl/Mediasite/play/71006dd2436e469fa3482128342db4d31d))
-De docent heeft een image gemaakt op basis van Arch Linux waar de benodigde software op is geïnstalleerd. Download [ems31_wsl.zip](https://hrnl-my.sharepoint.com/:u:/g/personal/versd_hr_nl/Ebu4mfWocu9HkxL4Uho8nE0BIv13daH0BqsH1xYBwhd7oQ) en pak deze uit naar bijvoorbeeld `c:\ems31_wsl\` of `%HOMEPATH%`. De hele WSL machine zal zich in deze map bevinden. Voer het `ems31_registreren` script uit door erop te dubbelklikken, dit installeert de ESM31 distributie. Dit kan even duren dus heb geduld.
+## EMS31 distributie installeren 
+De docent heeft een image gemaakt op basis van Arch Linux waar de benodigde software op is geïnstalleerd. Download de 3 bestanden uit [deze map](https://hrnl-my.sharepoint.com/:f:/g/personal/versd_hr_nl/IgAGMG2XviA1TqTZOqy6c9PtAYKd4BPRvciUIBhAaJuIWEk?e=qWie6t) per stuk, naar bijvoorbeeld `c:\ems31_wsl\` of `%HOMEPATH%`.  De hele WSL machine zal zich in deze map bevinden. Voer het `EMS31_registreren` script uit door erop te dubbelklikken, dit installeert de ESM31 distributie. Dit kan even duren dus heb geduld.
 
 ![](figs/ems30_wsl/ems30_registreren.png)
 
-Je kunt controleren of het is gelukt door op EMS31.exe dubbel te klikken.
+Je kunt controleren of het is gelukt door op het `EMS31` script dubbel te klikken.
 
 ![](figs/ems30_wsl/wsl_uitvoeren.png)
 
-Je kunt het gedownloade zipbestand en het backup.ext4.vhdx.gz bestand verwijderen om meteen wat schijfruimte vrij te geven.
+Je kunt het gedownloade zipbestand en het ems31.tar.gz bestand verwijderen om meteen wat schijfruimte vrij te geven.
 # VS Code installeren
 We zullen als IDE Visual Studio Code gaan gebruiken. Dit is een super aanpasbaar programma wat voor vele doeleinden kan worden gebruikt. Van Python en C tot Rust op microcontrollers. VS Code heeft standaard ook de optie om gekoppeld te worden aan de WSL instantie. Dit gaan we dan ook doen.
 
@@ -54,6 +54,8 @@ Met de extensie kunnen we nu verbinding maken met de WSL instantie. Druk in VSCo
 Er wordt verbinding gemaakt en een VSCode-server wordt onder de WSL instantie gestart:
 
 ![](figs/ems30_wsl/vscode_opening_wsl.png)
+
+Waarschijnlijk zijn wat extensies binnen de EMS31 image verouderd. VSCode zal de laatste versies ophalen en een "Update" of "Reload extensions" knop tonen naast de betreffende extensies. Klik hierop om de extensies te updaten en/of te herladen.
 
 ## Voorbeeldproject openen
 Het bovenste icoontje van de linker balk heet de "explorer". Dit is in feite de bestandsverkenner. Klik op "Open Folder" en ga naar "Opdrachten/Hallo_EMS31". Klik op "OK"

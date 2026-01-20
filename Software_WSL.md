@@ -12,7 +12,7 @@ De opdrachten moeten thuis op een pc uitgevoerd worden. We maken daarbij gebruik
 ![](figs/ems30_wsl/cmd_admin.png)
 
 ## Voer het volgende commando uit:
-`wsl --install --no-distribution`
+`wsl --install --no-distribution` . Onderstaande afbeelding laat zien hoe dit eruit ziet op een nieuwe installatie van Windows 11 Home versie 25H2:
 
 ![](figs/ems30_wsl/wsl_install_cmd.png)
 
@@ -20,15 +20,17 @@ Als er om administratie rechten wordt gevraagd kun je deze accepteren.
 `Start de computer nu opnieuw op.`
 
 ## EMS31 distributie installeren 
-De docent heeft een image gemaakt op basis van Arch Linux waar de benodigde software op is geïnstalleerd. Download de 3 bestanden uit [deze map](https://hrnl-my.sharepoint.com/:f:/g/personal/versd_hr_nl/IgAGMG2XviA1TqTZOqy6c9PtAYKd4BPRvciUIBhAaJuIWEk?e=qWie6t) per stuk, naar bijvoorbeeld `c:\ems31_wsl\` of `%HOMEPATH%`.  De hele WSL machine zal zich in deze map bevinden. Voer het `EMS31_registreren` script uit door erop te dubbelklikken, dit installeert de ESM31 distributie. Dit kan even duren dus heb geduld.
+De docent heeft een image gemaakt op basis van Arch Linux waar de benodigde software op is geïnstalleerd. Download de 3 bestanden uit [deze map](https://hrnl-my.sharepoint.com/:f:/g/personal/versd_hr_nl/IgAGMG2XviA1TqTZOqy6c9PtAYKd4BPRvciUIBhAaJuIWEk?e=qWie6t) per stuk, naar bijvoorbeeld `c:\ems31_wsl\` of `%HOMEPATH%`.  De hele WSL machine zal zich in deze map bevinden. Voer het `EMS31_registreren` script uit door erop te dubbelklikken (en eventueel het start-verzoek goed te keuren), dit installeert de ESM31 distributie. Dit kan even duren dus heb geduld. 
+
+N.B. standaard laat Windows geen bestandsextensies zien, dus het bestand heet misschien `EMS31_registreren` zonder `.cmd` extensie op jouw systeem.
 
 ![](figs/ems30_wsl/ems30_registreren.png)
 
-Je kunt controleren of het is gelukt door op het `EMS31` script dubbel te klikken.
+Je kunt controleren of het is gelukt door op het `EMS31` script dubbel te klikken of in een terminal (CMD of PowerShell) het commando `wsl -d EMS31` uit te voeren.
 
 ![](figs/ems30_wsl/wsl_uitvoeren.png)
 
-Je kunt het gedownloade zipbestand en het ems31.tar.gz bestand verwijderen om meteen wat schijfruimte vrij te geven.
+Je kunt de `ems31.tar(.gz)` en `EMS31_registreren(.cmd)` bestanden verwijderen om meteen wat schijfruimte vrij te geven.
 # VS Code installeren
 We zullen als IDE Visual Studio Code gaan gebruiken. Dit is een super aanpasbaar programma wat voor vele doeleinden kan worden gebruikt. Van Python en C tot Rust op microcontrollers. VS Code heeft standaard ook de optie om gekoppeld te worden aan de WSL instantie. Dit gaan we dan ook doen.
 
@@ -81,7 +83,7 @@ Je kunt een breakpoint in main.c zetten en debuggen om te kijken of alles werkt 
 Gezien bij EMS31 er veel met Git wordt gewerkt is het handig ook alvast Git te configureren binnen de EMS31 WSL-instantie. Je kunt hiervoor de stappen volgen van [deze handleiding](Software_WSL_git.md)
 
 # WSL instantie verwijderen
-Na afloop van dit vak wil je misschien de instantie van je computer halen. Dit kun je doen met behulp van het `EMS31.exe clean` commando in de map waar je de WSL instantie had geplaatst.
+Na afloop van dit vak wil je misschien de instantie van je computer halen. Dit kun je doen door een terminal te openen (CMD of PowerShell) en dan `wsl --unregister EMS31` uit te voeren.
 
 # CCS en SimpleLink SDK installeren
 Bij EMS10 en EMS20 heb je al gebruik gemaakt van Code Composer Studio (CCS) van Texas Instruments om de [EXP430G2ET LaunchPad](https://www.ti.com/tool/MSP-EXP430G2ET) en de [CC3220S LaunchPad](https://www.ti.com/tool/CC3220S-LAUNCHXL) te programmeren. 

@@ -7,19 +7,22 @@
 De opdrachten moeten thuis op een pc uitgevoerd worden. We maken daarbij gebruik van een groot aantal programma's. De eenvoudigste manier om dit te doen is door gebruik te maken van Windows Subsystem for Linux (WSL). De stappen gaan ervan uit dat jouw Windows systeem [up-to-date is met de laatste windows-update versies](https://support.microsoft.com/en-us/windows/get-the-latest-windows-update-7d20e88c-0568-483a-37bc-c3885390d212) en [virtualisatie aan heeft staan](https://thegeekpage.com/how-to-check-if-virtualization-is-enabled-in-windows-10/).
 
 # WSL installeren
-## Open een CMD venster met administratierechten:
+Open een CMD venster met administratierechten:
 
 ![](figs/ems30_wsl/cmd_admin.png)
 
-## Voer het volgende commando uit:
-`wsl --install --no-distribution` . Onderstaande afbeelding laat zien hoe dit eruit ziet op een nieuwe installatie van Windows 11 Home versie 25H2:
+Voer het volgende commando uit:
+
+`wsl --install --no-distribution`
+
+Onderstaande afbeelding laat zien hoe dit eruit ziet op een nieuwe installatie van Windows 11 Home versie 25H2:
 
 ![](figs/ems30_wsl/wsl_install_cmd.png)
 
 Als er om administratie rechten wordt gevraagd kun je deze accepteren.
-`Start de computer nu opnieuw op.`
+**Start de computer nu opnieuw op.**
 
-## EMS31 distributie installeren 
+# EMS31 distributie installeren 
 De docent heeft een image gemaakt op basis van Arch Linux waar de benodigde software op is geïnstalleerd. Download de 3 bestanden uit [deze map](https://hrnl-my.sharepoint.com/:f:/g/personal/versd_hr_nl/IgAGMG2XviA1TqTZOqy6c9PtAYKd4BPRvciUIBhAaJuIWEk?e=qWie6t) per stuk, naar bijvoorbeeld `c:\ems31_wsl\` of `%HOMEPATH%`.  De hele WSL machine zal zich in deze map bevinden. Voer het `EMS31_registreren` script uit door erop te dubbelklikken (en eventueel het start-verzoek goed te keuren), dit installeert de ESM31 distributie. Dit kan even duren dus heb geduld. 
 
 N.B. standaard laat Windows geen bestandsextensies zien, dus het bestand heet misschien `EMS31_registreren` zonder `.cmd` extensie op jouw systeem.

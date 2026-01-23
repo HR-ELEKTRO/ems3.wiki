@@ -10,16 +10,15 @@ Git commits laten altijd een naam en email-adres zien. Omdat de WSL-instantie no
     $ git config --global user.email d.versluis@hr.nl
 
 ## Bitbucket authenticatie
-Bitbucket (en GitHub, GitLab etc.) ondersteunen twee manieren van authenticatie. Met sleutels of met app-wachtwoorden. Werken met sleutels is veruit het makkelijkst dus dat wordt hier uitgelegd.
+Bitbucket (en GitHub, GitLab etc.) ondersteunt authenticatie met een publieke en een privé sleutel. 
 
-### SSH-sleutel
-SSH (Secure Shell) staat nog niet geïnstalleerd op de EMS-distributie. We kunnen dit installeren met:
+Om een sleutelpaar te genereren gebruiken we SSH (Secure Shell). SSH staat nog niet geïnstalleerd op de EMS-distributie. We kunnen dit installeren met:
 
     $ sudo pacman -Sy openssh
 
 Als er om een wachtwoord wordt gevraagd, vul dan "ems" in.
 
-Hierna kunnen we een sleutel laten genereren. De standaard instellingen zijn prima, dus je kunt bij elke vraag op enter drukken:
+Hierna kunnen we een sleutelpaar laten genereren. De standaard instellingen zijn prima, dus je kunt bij elke vraag op enter drukken:
 
     $ ssh-keygen -t ed25519
 

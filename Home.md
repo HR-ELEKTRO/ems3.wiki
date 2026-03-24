@@ -69,7 +69,7 @@ De eindopdracht en de herkansing voor de eindopdracht van kwartaal 3 (Eindopdrac
 - De [SEI](https://www.securecoding.cert.org) CERT C Coding Reference Guide kun je [hier](Documenten/SEI_CERT_2016_C_Coding_Standard.pdf) vinden.
 - De [IPA](https://www.ipa.go.jp) C Coding Standard kun je [hier](Documenten/IPA_2018_Embedded_System_development_Coding_Reference_guide.pdf) vinden.
 - Tool om documentatie te genereren vanuit de sourcecode: [http://www.doxygen.org](http://www.doxygen.org/).
-- Interessante marktstudie op het gebied van Embedded Systems: [Aspencore_2023_Embedded_Markets_Study.pdf](Documenten/Aspencore_2023_Embedded_Markets_Study.pdf).
+- Interessante marktstudie op het gebied van Embedded Systems: [Aspencore_2025_Embedded_Markets_Study.pdf](Documenten/Aspencore_2025_Embedded_Markets_Study.pdf).
 
 ### Tips en Tricks kwartaal 3
 

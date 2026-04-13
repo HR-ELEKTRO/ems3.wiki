@@ -15,7 +15,7 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 
 ## Benodigde software
 
-De opdrachten worden thuis op een pc uitgevoerd. We maken daarbij gebruik WSL (Windows Subsystem for Linux). Een installatiehandleiding vind je [hier](Software_WSL.md). **Zorg dat je deze software vóór de eerste les geïnstalleerd hebt.**
+De opdrachten worden thuis op een pc uitgevoerd. We maken daarbij gebruik WSL (Windows Subsystem for Linux). Een installatiehandleiding vind je [hier](Software_WSL). **Zorg dat je deze software vóór de eerste les geïnstalleerd hebt.**
 
 ## Benodigde hardware
 
@@ -70,7 +70,7 @@ De eindopdracht en de herkansing voor de eindopdracht van kwartaal 3 (Eindopdrac
 ### Tips en Tricks kwartaal 3
 
 - Plug-in om samen te werken binnen Visual Code Studio: [Live Share](https://marketplace.visualstudio.com/items?itemName=MS-vsliveshare.vsliveshare).
-- [Git opzetten in WSL-distributie.](Software_WSL_git.md)
+- [Git opzetten in WSL-distributie.](Software_WSL_git)
 - Gebruik deze .gitignore file in Visual Studio Code projecten om je Git repository 'schoon' te houden: [.gitignore](https://raw.githubusercontent.com/HR-ELEKTRO/ems3/refs/heads/master/gitignore_VSCode/.gitignore).
 - Gebruik deze .gitignore file in Code Composer Studio projecten om je Git repository 'schoon' te houden: [.gitignore](https://raw.githubusercontent.com/HR-ELEKTRO/ems3/refs/heads/master/gitignore_VSCode/.gitignore).
 - ...

@@ -1,6 +1,3 @@
-# Inhoudsopgave
-[TOC]
-
 # Git opzetten in WSL-distributie
 
 ## Naam en email adres configureren

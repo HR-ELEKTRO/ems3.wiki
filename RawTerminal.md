@@ -6,8 +6,6 @@ Als je in een C-programma dat in een terminal draait kleur wilt gebruiken, dan k
 
 Bijna alle terminalemulatieprogramma's ondersteunen deze ANSI/VT100 Escape Sequences (bijvoorbeeld [PuTTY](https://www.putty.org/) en [TeraTerm](https://ttssh2.osdn.jp/index.html.en)). CoolTerm ondersteunt deze codes echter niet. Ook de ingebouwde terminal (Console) in Eclipse ondersteunt deze codes niet.
 
-[TOC]
-
 ## Visual Studio Code terminal met WSL
 
 Om de Visual Studio Code terminal onder WSL in raw mode te kunnen gebruiken maken we gebruik van de termio library [`termio`](https://pubs.opengroup.org/onlinepubs/9699919799/basedefs/termios.h.html). In het onderstaande [programma](progs/raw_terminal.c) maken we gebruik van de functies [`tcgetattr()`](https://pubs.opengroup.org/onlinepubs/9699919799/functions/tcgetattr.html) en [`tcsetattr`](https://pubs.opengroup.org/onlinepubs/9699919799/functions/tcsetattr.html) om de terminal in het begin van het programma in raw mode en aan het einde van het programma weer in cooked mode te zetten. We kunnen dan de standaardfunctie [`getchar()`](https://pubs.opengroup.org/onlinepubs/9699919799/) gebruiken om een ingetypt karakter meteen in te lezen.

@@ -1,8 +1,4 @@
-# Inhoudsopgave
-
-[TOC]
-
-# Software benodigd voor EMS31
+# Software benodigd voor EMS3
 
 De opdrachten moeten thuis op een pc uitgevoerd worden. We maken daarbij gebruik van een groot aantal programma's. De eenvoudigste manier om dit te doen is door gebruik te maken van Windows Subsystem for Linux (WSL). De stappen gaan ervan uit dat jouw Windows systeem [up-to-date is met de laatste windows-update versies](https://support.microsoft.com/en-us/windows/get-the-latest-windows-update-7d20e88c-0568-483a-37bc-c3885390d212) en [virtualisatie aan heeft staan](https://thegeekpage.com/how-to-check-if-virtualization-is-enabled-in-windows-10/).
 
@@ -22,7 +18,7 @@ Onderstaande afbeelding laat zien hoe dit eruit ziet op een nieuwe installatie v
 Als er om administratie rechten wordt gevraagd kun je deze accepteren.
 **Start de computer nu opnieuw op.**
 
-# EMS31 distributie installeren 
+# EMS3 distributie installeren 
 De docent heeft een image gemaakt op basis van Arch Linux waar de benodigde software op is geïnstalleerd. Download de 3 bestanden uit [deze map](https://hrnl-my.sharepoint.com/:f:/g/personal/versd_hr_nl/IgAGMG2XviA1TqTZOqy6c9PtAYKd4BPRvciUIBhAaJuIWEk?e=qWie6t) per stuk, naar bijvoorbeeld `c:\ems31_wsl\` of `%HOMEPATH%`.  De hele WSL machine zal zich in deze map bevinden. Voer het `EMS31_registreren` script uit door erop te dubbelklikken (en eventueel het start-verzoek goed te keuren), dit installeert de ESM31 distributie. Dit kan even duren dus heb geduld. 
 
 N.B. standaard laat Windows geen bestandsextensies zien, dus het bestand heet misschien `EMS31_registreren` zonder `.cmd` extensie op jouw systeem.
@@ -83,19 +79,19 @@ Je kunt een breakpoint in main.c zetten en debuggen om te kijken of alles werkt 
 ![](figs/ems30_wsl/vscode_debugging.png)
 
 # Git Instellen
-Gezien bij EMS31 er veel met Git wordt gewerkt is het handig ook alvast Git te configureren binnen de EMS31 WSL-instantie. Je kunt hiervoor de stappen volgen van [deze handleiding](Software_WSL_git.md)
+Gezien dat er bij EMS3 veel met Git wordt gewerkt is het handig ook alvast Git te configureren binnen de EMS3 WSL-instantie. Je kunt hiervoor de stappen volgen van [deze handleiding](Software_WSL_git)
 
 # WSL instantie verwijderen
 Na afloop van dit vak wil je misschien de instantie van je computer halen. Dit kun je doen door een terminal te openen (CMD of PowerShell) en dan `wsl --unregister EMS31` uit te voeren.
 
 # CCS en SimpleLink SDK installeren
 Bij EMS10 en EMS20 heb je al gebruik gemaakt van Code Composer Studio (CCS) van Texas Instruments om de [EXP430G2ET LaunchPad](https://www.ti.com/tool/MSP-EXP430G2ET) en de [CC3220S LaunchPad](https://www.ti.com/tool/CC3220S-LAUNCHXL) te programmeren. 
-Deze Launchpads gaan je bij EMS31 ook weer gebruiken. 
+Deze Launchpads gaan je bij EMS3 ook weer gebruiken. 
 We raden je aan om Code Composer Studio **versie 12.4** en de SimpleLink CC32XX SDK **versie 6.10** te installeren.
 Je kunt hiervoor de stappen volgen van [deze handleiding](https://bitbucket.org/HR_ELEKTRO/ems20/wiki/installatie_software.md).
 
 # Software installeren binnen WSL
-De EMS31 distributie maakt gebruik van Arch Linux.
+De EMS3 distributie maakt gebruik van Arch Linux.
 De package manager van Arch Linux heet "`pacman`".
 Arch Linux maakt gebruik van een rolling release systeem.
 Dit betekent dat, in tegenstelling tot Ubuntu, je vrijwel altijd up-to-date bent. 

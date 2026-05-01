@@ -106,6 +106,7 @@ De eindopdracht en de herkansing voor de eindopdracht van kwartaal 4 (Eindopdrac
 
 ### Informatie kwartaal 4
 
+- Hoe je een C++23 programma in WSL *zonder* CMake kunt compileren, runnen en debuggen vind je hier: [WSL_C++23](WSL_C++23).
 - Op embedded.com verscheen in april 2020 een artikel waarin wordt betoogd dat het *nu* tijd is om over te stappen van C naar C++ voor het schrijven van embedded code: [https://www.embedded.com/3-reasons-to-transition-from-c-to-c/](https://www.embedded.com/3-reasons-to-transition-from-c-to-c/).
 - In juni 2020 heeft Bjarne Stroustrup een artikel geschreven waarin hij de ontwikkelening van C++ beschijft tussen 2006 en 2020. Het eerste deel is vooral interessant voor mensen die van geschiedenis houden, maar daarna beschrijft hij de verandereningen in C++20 (die nog niet in het dictaat zijn opgenomen) en geeft hij een beeld van de toekomst van C++: [https://dl.acm.org/doi/pdf/10.1145/3386320](https://dl.acm.org/doi/pdf/10.1145/3386320).
 - De styleguide die wij gebruiken bij het schrijven van C++ code kun je hier vinden: [https://github.com/isocpp/CppCoreGuidelines/blob/master/CppCoreGuidelines.md](https://github.com/isocpp/CppCoreGuidelines/blob/master/CppCoreGuidelines.md).

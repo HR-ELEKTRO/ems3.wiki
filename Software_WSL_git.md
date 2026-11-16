@@ -3,8 +3,8 @@
 ## Naam en email adres configureren
 Git commits laten altijd een naam en email-adres zien. Omdat de WSL-instantie nooit Git heeft gebruikt zul je nog moeten aangeven wie je bent. Open een terminal in Visual Studio Code (Ctrl+`) en gebruik de volgende commando's om jouw eigen naam en emailadres aan te geven:
 
-    $ git config --global user.name "Daniel Versluis"
-    $ git config --global user.email d.versluis@hr.nl
+    $ git config --global user.name "Daniel"
+    $ git config --global user.email daniel@domein.nl
 
 ## Bitbucket authenticatie
 Bitbucket (en GitHub, GitLab etc.) ondersteunt authenticatie met een publieke en een privé sleutel. 
@@ -29,7 +29,7 @@ Kopieer de uitvoer. Je kunt jouw sleutel op de onderstaande manier toevoegen aan
 
  Uiteindelijk kun je testen of de sleutel werkt met
 
-    $ ssh -T git@bitbucket.org
+    $ ssh -T git@ssh.bitbucket.org
 
 Accepteer de sleutel van Bitbucket door "yes" in te typen.
 

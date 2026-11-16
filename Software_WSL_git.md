@@ -29,7 +29,7 @@ Kopieer de uitvoer. Je kunt jouw sleutel op de onderstaande manier toevoegen aan
 
  Uiteindelijk kun je testen of de sleutel werkt met
 
-    $ ssh -T git@bitbucket.org
+    $ ssh -T git@ssh.bitbucket.org
 
 Accepteer de sleutel van Bitbucket door "yes" in te typen.
 

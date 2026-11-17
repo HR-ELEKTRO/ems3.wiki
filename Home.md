@@ -53,7 +53,7 @@ De eindopdracht en de herkansing voor de eindopdracht van kwartaal 3 (Eindopdrac
 - Jens Gustedt. *Modern C.* 2de ed. Manning Publications, 2019. ISBN: 978-1-61729-581-2. URL: [https://hal.inria.fr/hal-02383654/document](https://hal.inria.fr/hal-02383654/document). In dit gratis boek kun je gedetailleerde informatie over C vinden.
 - Een gedetailleerde (Engelstalige) FAQ over de programmeertaal C is beschikbaar op: [http://c-faq.com/](http://c-faq.com/).
 - Veel gedetailleerde informatie over C kun je ook vinden op: [http://en.cppreference.com/w/c](http://en.cppreference.com/w/c).
-- Een dictaat over C waar nog aan wordt gewerkt vind je hier: [De programmeertaal C – een overzicht](https://bitbucket.org/HR_ELEKTRO/cprog/wiki/Home).
+- Een dictaat over C waar nog aan wordt gewerkt vind je hier: [De programmeertaal C – een overzicht](https://github.com/HR-ELEKTRO/cprog/wiki).
 - Documentatie van make: [make.html](https://www.gnu.org/software/make/manual/make.html).
 - Documentatie van CMake: [CMake](https://cmake.org/documentation/).
 - Lijst met datastructuren op Wikipedia: [List_of_data_structures](https://en.wikipedia.org/wiki/List_of_data_structures).
@@ -84,7 +84,7 @@ De eindopdracht en de herkansing voor de eindopdracht van kwartaal 3 (Eindopdrac
 ### Studiemateriaal kwartaal 4
 
 Harry Broeders. Dictaat Objectgeoriënteerd Programmeren in C++. 1ste ed.
-Hogeschool Rotterdam, 2020. URL: [https://bitbucket.org/HR_ELEKTRO/cppprog](https://bitbucket.org/HR_ELEKTRO/cppprog). Dit dictaat wordt gebruikt bij de introductie in C++.
+Hogeschool Rotterdam, 2020. URL: [https://github.com/HR-ELEKTRO/cppprog/wiki](https://github.com/HR-ELEKTRO/cppprog/wiki). Dit dictaat wordt gebruikt bij de introductie in C++.
 
 Joost Vennekens. Objectgericht ontwerpen. 1ste ed. De Nayer instituut, 2011.
 URL: [https://people.cs.kuleuven.be/%7Ejoost.vennekens/DN/OO-UML-cursus.pdf](https://people.cs.kuleuven.be/%7Ejoost.vennekens/DN/OO-UML-cursus.pdf). Dit dictaat wordt gebruikt bij de introductie in UML.

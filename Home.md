@@ -23,7 +23,7 @@ De opdrachten worden thuis op een pc uitgevoerd. We maken daarbij gebruik WSL (W
 
 ## Benodigde hardware
 
-Naast je eigen pc maak je ook gebruik van de MSP430G2 Launchpad die je ook al bij [EMS1](https://github.com/HR-ELEKTRO/ems1/wiki/ hebt gebruikt en de CC3220S Launchpad die je ook al bij [EMS2](https://github.com/Harry-Broeders/ems20/wiki) hebt gebruikt. Beide zijn, indien nodig, te koop in de [Hintshop](https://hintshop.hr.nl/ProductOverzicht.aspx?afdeling=1530160-10).
+Naast je eigen pc maak je ook gebruik van de MSP430G2 Launchpad die je ook al bij [EMS1](https://github.com/HR-ELEKTRO/ems1/wiki/) hebt gebruikt en de CC3220S Launchpad die je ook al bij [EMS2](https://github.com/Harry-Broeders/ems20/wiki) hebt gebruikt. Beide zijn, indien nodig, te koop in de [Hintshop](https://hintshop.hr.nl/ProductOverzicht.aspx?afdeling=1530160-10).
 
 ## Kwartaal 3
 
